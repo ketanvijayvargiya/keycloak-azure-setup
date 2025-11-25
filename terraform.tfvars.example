@@ -1,0 +1,34 @@
+# Azure Configuration
+subscription_id = "your-azure-subscription-id-here"
+
+# Resource Configuration
+resource_group_name = "rg-keycloak"
+location            = "East US"
+
+# PostgreSQL Configuration
+postgresql_server_name    = "psql-keycloak-server-unique"
+postgresql_version        = "15"
+postgresql_admin_username = "keycloakadmin"
+postgresql_admin_password = "YourSecurePassword123!"
+postgresql_storage_mb     = 32768
+postgresql_sku_name       = "B_Standard_B1ms"
+
+# Keycloak Database
+keycloak_db_name = "keycloak"
+
+# App Service Configuration
+app_service_plan_name = "asp-keycloak"
+app_service_sku       = "B2"
+keycloak_app_name     = "keycloak-app-unique-name"  # Must be globally unique
+keycloak_version      = "latest"
+
+# Keycloak Admin Credentials
+keycloak_admin_username = "admin"
+keycloak_admin_password = "YourKeycloakAdminPassword123!"
+
+# Tags
+tags = {
+  Environment = "Development"
+  Application = "Keycloak"
+  ManagedBy   = "Terraform"
+}
